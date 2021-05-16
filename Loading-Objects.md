@@ -1,0 +1,2 @@
+The 'load_files()' function in 'time_evo_tc.py' loads rabiObj() objects into your script. **Note that it is not a builtin RabiObj() function. **
+**For an example of using loaded rabiObj() objects see load_script.py**
